@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-05 18:15:41">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>NIN_DM_Music_Project_v1</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>e27d1c2c4745d3505f59f8f4726d432c</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:39</sys_created_on>
+<sys_id>05e268e04785d3505f59f8f4726d43e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:39</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_equipment_type</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_equipment_type" table="incident"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>1</choice><choice_field/><choice_table/><column_label>Equipment Type</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_equipment_type</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Choice">choice</internal_type><mandatory>false</mandatory><max_length>255</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:49</sys_created_on><sys_id>d7775c604745d3505f59f8f4726d43d7</sys_id><sys_name>Equipment Type</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_u_equipment_type</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>2021975620</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>11e268e04785d3505f59f8f4726d43e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473d9f6d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Equipment Type</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>6f779c60d145d35080754f6672c69232</update_guid>
+<update_guid_history>6f779c60d145d35080754f6672c69232:2021975620,ab779c608c45d350ad4a4f113aa1320f:1128741857</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_is_live_concert_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_is_live_concert" label="Is Live Concert?" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_is_live_concert</element><help/><hint/><label>Is Live Concert?</label><language>en</language><name>incident</name><plural/><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:17:26</sys_created_on><sys_id>d0951c6c4705d3505f59f8f4726d434a</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Is Live Concert?</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_is_live_concert_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:17:26</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1385308053</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>11e2a4a44785d3505f59f8f4726d43c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24735ef0f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Is Live Concert?</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>60951c6c7305d35069bf3cc84f72ec89</update_guid>
+<update_guid_history>60951c6c7305d35069bf3cc84f72ec89:-1385308053,6c951c6c7605d350cc32d2545d85ef6c:-1385308053,6c951c6c4005d3501f6c01053a4b9e62:-1417156235</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_286ad0e44745d3505f59f8f4726d43fd</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="incident"&gt;assignment_group=cbcc446c47c1d3505f59f8f4726d43d0^EQ&lt;item display_table="sys_user_group" display_value="NIN" endquery="false" field="assignment_group" goto="false" newquery="false" operator="=" or="false" value="cbcc446c47c1d3505f59f8f4726d43d0"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;false&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;NIN UI Policy - Require Equipment Type for NIN&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-05 17:40:03&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;286ad0e44745d3505f59f8f4726d43fd&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;NIN UI Policy - Require Equipment Type for NIN&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_286ad0e44745d3505f59f8f4726d43fd&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-05 17:40:03&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-685381684</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>15e2a4a44785d3505f59f8f4726d43c3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2474aa2560000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>NIN UI Policy - Require Equipment Type for NIN</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>37ba9ce40245d350a082724784be58aa</update_guid>
+<update_guid_history>37ba9ce40245d350a082724784be58aa:-685381684</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_716418e84705d3505f59f8f4726d4315</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Music Production &amp; Gear" section_id="716418e84705d3505f59f8f4726d4315" sys_domain="global" table="incident" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>u_genre_style</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>23779c604745d3505f59f8f4726d435e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_sound_engineer</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>eb779c604745d3505f59f8f4726d435e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_equipment_type</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>a7779c604745d3505f59f8f4726d435f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>63779c604745d3505f59f8f4726d4360</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_is_live_concert</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>2f779c604745d3505f59f8f4726d4360</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_track_setlist_notes</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>e7779c604745d3505f59f8f4726d4361</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.end_split</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>a3779c604745d3505f59f8f4726d4362</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type>.end_split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>short_description</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>6f779c604745d3505f59f8f4726d4362</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>description</element><position>8</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>2b779c604745d3505f59f8f4726d4363</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>cxs_table_search.xml</element><position>9</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>e3779c604745d3505f59f8f4726d4364</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter display_value="Contextual Search Results">11eb1622eb1121003623666cd206fe56</sys_ui_formatter><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:25:50</sys_updated_on><sys_user/><type>formatter</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Music Production &amp; Gear</caption><header>false</header><name>incident</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:20</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>716418e84705d3505f59f8f4726d4315</sys_id><sys_mod_count>0</sys_mod_count><sys_name>incident</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_section_716418e84705d3505f59f8f4726d4315</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:20</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-1733997233</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>19e2a4a44785d3505f59f8f4726d43c4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473da1170000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>af779c60c945d350323db4d49d199e67</update_guid>
+<update_guid_history>af779c60c945d350323db4d49d199e67:-1733997233,8016d0ec2805d3502db5d9e2554fb2a0:-581896841,2c951c6c5d05d350bf1a368c3df0e89d:978314207,466418e82d05d35065aa9e25365e266d:-1675080567</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_sound_engineer</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_sound_engineer" table="incident"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>Sound Engineer</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_sound_engineer</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Reference">reference</internal_type><mandatory>false</mandatory><max_length>32</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference display_value="" name="sys_user">sys_user</reference><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:19:33</sys_created_on><sys_id>ef0690ec4705d3505f59f8f4726d434e</sys_id><sys_name>Sound Engineer</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_u_sound_engineer</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:19:34</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1901211996</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>1de2a4a44785d3505f59f8f4726d43c0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24737e4d60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Sound Engineer</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>ff06d0ec5705d3506fae7a1335869f54</update_guid>
+<update_guid_history>ff06d0ec5705d3506fae7a1335869f54:-1901211996,670690ec7905d3500656dff5b97ddbaa:-2142947719</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_track_setlist_notes</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_track_setlist_notes" table="incident"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>Track / Setlist Notes</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_track_setlist_notes</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>250</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:19:34</sys_created_on><sys_id>6f0690ec4705d3505f59f8f4726d436c</sys_id><sys_name>Track / Setlist Notes</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_u_track_setlist_notes</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:19:34</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-428897912</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>51e2a4a44785d3505f59f8f4726d43c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24737e3640000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Track / Setlist Notes</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>f70690ec4f05d350b344239c30a923f5</update_guid>
+<update_guid_history>f70690ec4f05d350b344239c30a923f5:-428897912,270690ec2805d35077b1e0dc4cb9c3a6:-1058217749</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_sound_engineer_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_sound_engineer" label="Sound Engineer" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_sound_engineer</element><help/><hint/><label>Sound Engineer</label><language>en</language><name>incident</name><plural/><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:19:33</sys_created_on><sys_id>eb0690ec4705d3505f59f8f4726d4367</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Sound Engineer</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_sound_engineer_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:19:35</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1680727232</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>55e2a4a44785d3505f59f8f4726d43c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24737e57f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Sound Engineer</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>b306d0ec6c05d350a1fef6b9467b1a88</update_guid>
+<update_guid_history>b306d0ec6c05d350a1fef6b9467b1a88:-1680727232,f706d0ec4405d350135569a92a07e55f:-1680727232,6f0690ec3805d35069d65bb3a7b17db0:-164021435</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_407918644745d3505f59f8f4726d4349</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="incident"&gt;assignment_group=853d082847cd93505f59f8f4726d4362^ORu_is_live_concert=true^EQ&lt;item display_table="sys_user_group" display_value="DM" endquery="false" field="assignment_group" goto="false" newquery="false" operator="=" or="false" value="853d082847cd93505f59f8f4726d4362"/&gt;&lt;item endquery="false" field="u_is_live_concert" goto="false" newquery="false" operator="=" or="true" value="true"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;false&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;DM UI Policy&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-05 17:35:53&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;407918644745d3505f59f8f4726d4349&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;DM UI Policy&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_407918644745d3505f59f8f4726d4349&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-05 17:35:53&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1520597609</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>59e2a4a44785d3505f59f8f4726d43c3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24746d18c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>DM UI Policy</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>62c990a42e45d350a5b7dbf4b92a954c</update_guid>
+<update_guid_history>62c990a42e45d350a5b7dbf4b92a954c:-1520597609</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_bf1d96e3c0a801640190725e63f8ac80</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="bf1d96e3c0a801640190725e63f8ac80" sys_domain="global" table="incident" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>number</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>c26418e84705d3505f59f8f4726d4351</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>caller_id</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>4a6418e84705d3505f59f8f4726d4352</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>category</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>066418e84705d3505f59f8f4726d4353</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>subcategory</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>ce6418e84705d3505f59f8f4726d4353</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>business_service</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>8a6418e84705d3505f59f8f4726d4354</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>service_offering</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>466418e84705d3505f59f8f4726d4355</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>cmdb_ci</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>026418e84705d3505f59f8f4726d4356</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>universal_request</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>ca6418e84705d3505f59f8f4726d4356</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>route_reason</element><position>8</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>866418e84705d3505f59f8f4726d4357</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>9</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>426418e84705d3505f59f8f4726d4358</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>contact_type</element><position>10</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>0e6418e84705d3505f59f8f4726d4358</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>state</element><position>11</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>c66418e84705d3505f59f8f4726d4359</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>hold_reason</element><position>12</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>826418e84705d3505f59f8f4726d435a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>impact</element><position>13</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>4e6418e84705d3505f59f8f4726d435a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>urgency</element><position>14</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>0a6418e84705d3505f59f8f4726d435b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>priority</element><position>15</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>c26418e84705d3505f59f8f4726d435c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>assignment_group</element><position>16</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>8e6418e84705d3505f59f8f4726d435c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>assigned_to</element><position>17</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_id>4a6418e84705d3505f59f8f4726d435d</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>incident</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>fred.luddy</sys_created_by><sys_created_on>2004-07-14 19:25:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>bf1d96e3c0a801640190725e63f8ac80</sys_id><sys_mod_count>0</sys_mod_count><sys_name>incident</sys_name><sys_overrides/><sys_package display_value="Incident Updates" source="com.snc.incident.updates">4a9e435e90d81310493a380252eb0e13</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_section_bf1d96e3c0a801640190725e63f8ac80</sys_update_name><sys_updated_by>system_bootstrap</sys_updated_by><sys_updated_on>2004-12-13 18:05:34</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>556994560</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>5de2a4a44785d3505f59f8f4726d43c4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473147330000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>c66418e82905d350e40a8fe7bbc8c362</update_guid>
+<update_guid_history>c66418e82905d350e40a8fe7bbc8c362:556994560,b96418e87305d350c217a5d029a4dd3b:-1481541142</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_genre_style</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_genre_style" table="incident"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>1</choice><choice_field/><choice_table/><column_label>Genre / Style</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_genre_style</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Choice">choice</internal_type><mandatory>false</mandatory><max_length>255</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:19</sys_created_on><sys_id>2964d4e84705d3505f59f8f4726d437c</sys_id><sys_name>Genre / Style</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_u_genre_style</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:20</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1865894292</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>91e2a4a44785d3505f59f8f4726d43c0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473143c60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Genre / Style</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>f964d4e81b05d350804aff44cfcdfee6</update_guid>
+<update_guid_history>f964d4e81b05d350804aff44cfcdfee6:1865894292,e964d4e82b05d35072bdad600520a0b9:-1235543593</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_equipment_type_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_equipment_type" label="Equipment Type" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_equipment_type</element><help/><hint/><label>Equipment Type</label><language>en</language><name>incident</name><plural/><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:25:50</sys_created_on><sys_id>93775c604745d3505f59f8f4726d43fd</sys_id><sys_mod_count>5</sys_mod_count><sys_name>Equipment Type</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_equipment_type_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:26:41</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1114411884</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>95e2a4a44785d3505f59f8f4726d43c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473e681c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Equipment Type</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>40b754a03b45d35058cdfc097d32ca64</update_guid>
+<update_guid_history>40b754a03b45d35058cdfc097d32ca64:-1114411884,27779c60fe45d350e6e351259dfc9d3d:-1114411884,63779c609545d350d42517ede0bd7113:1768855277</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_track_setlist_notes_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_track_setlist_notes" label="Track / Setlist Notes" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_track_setlist_notes</element><help/><hint/><label>Track / Setlist Notes</label><language>en</language><name>incident</name><plural/><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:19:34</sys_created_on><sys_id>eb0690ec4705d3505f59f8f4726d4392</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Track / Setlist Notes</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_track_setlist_notes_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:19:34</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>998920043</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>99e2a4a44785d3505f59f8f4726d43c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24737e4140000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Track / Setlist Notes</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>b306d0ec7505d350953891740bb1961c</update_guid>
+<update_guid_history>b306d0ec7505d350953891740bb1961c:998920043,7706d0ecca05d3503a4da2c934ccda0c:998920043,2f0690ec8405d3503a209510854f42ad:416846438</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_action_41e954a44745d3505f59f8f4726d43ac</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>u_track_setlist_notes</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:37:16</sys_created_on><sys_id>41e954a44745d3505f59f8f4726d43ac</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_track_setlist_notes</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_policy_action_41e954a44745d3505f59f8f4726d43ac</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:37:16</sys_updated_on><table>incident</table><ui_policy display_value="DM UI Policy">407918644745d3505f59f8f4726d4349</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=41e954a44745d3505f59f8f4726d43ac"/></record_update>]]></payload>
+<payload_hash>-214117795</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>9de2a4a44785d3505f59f8f4726d43c3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2474817dd0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>u_track_setlist_notes</target_name>
+<type>UI Policy Action</type>
+<update_domain>global</update_domain>
+<update_guid>8b1ad8a47845d3505071c6ec8058b4a8</update_guid>
+<update_guid_history>8b1ad8a47845d3505071c6ec8058b4a8:-214117795</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_choice_incident_u_equipment_type</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_choice action="INSERT_OR_UPDATE" field="u_equipment_type" table="incident" version="3"><sys_choice_set action="INSERT_OR_UPDATE"><element>u_equipment_type</element><name>incident</name><sys_class_name>sys_choice_set</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:26:41</sys_created_on><sys_id>80b714a04745d3505f59f8f4726d43c8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_equipment_type</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_choice_incident_u_equipment_type</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:26:41</sys_updated_on></sys_choice_set><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_equipment_type</element><hint/><inactive>false</inactive><label>Synthesizer</label><language>en</language><name>incident</name><sequence>0</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:26:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>88b714a04745d3505f59f8f4726d43c7</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:26:41</sys_updated_on><value>Synthesizer</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_equipment_type</element><hint/><inactive>false</inactive><label>Guitar / Bass</label><language>en</language><name>incident</name><sequence>1</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:26:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ccb754a04745d3505f59f8f4726d4319</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:26:41</sys_updated_on><value>Guitar / Bass</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_equipment_type</element><hint/><inactive>false</inactive><label>Studio Console</label><language>en</language><name>incident</name><sequence>2</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:26:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c8b754a04745d3505f59f8f4726d432c</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:26:41</sys_updated_on><value>Studio Console</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_equipment_type</element><hint/><inactive>false</inactive><label>Stage Lighting</label><language>en</language><name>incident</name><sequence>3</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:26:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c4b754a04745d3505f59f8f4726d433f</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:26:41</sys_updated_on><value>Stage Lighting</value></sys_choice></sys_choice></record_update>]]></payload>
+<payload_hash>-1405541732</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:39</sys_created_on>
+<sys_id>c9e268e04785d3505f59f8f4726d43e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473e67b60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:39</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Equipment Type</target_name>
+<type>Choice list</type>
+<update_domain>global</update_domain>
+<update_guid>8cb754a0a145d350ff038ea2d2f92953</update_guid>
+<update_guid_history>8cb754a0a145d350ff038ea2d2f92953:-1405541732</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_action_c5da10284745d3505f59f8f4726d43e6</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>u_equipment_type</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:41:12</sys_created_on><sys_id>c5da10284745d3505f59f8f4726d43e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_equipment_type</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_policy_action_c5da10284745d3505f59f8f4726d43e6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:41:12</sys_updated_on><table>incident</table><ui_policy display_value="NIN UI Policy - Require Equipment Type for NIN">286ad0e44745d3505f59f8f4726d43fd</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=c5da10284745d3505f59f8f4726d43e6"/></record_update>]]></payload>
+<payload_hash>-1678197899</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>d1e2a4a44785d3505f59f8f4726d43c4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2474bb2db0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>u_equipment_type</target_name>
+<type>UI Policy Action</type>
+<update_domain>global</update_domain>
+<update_guid>740b9428e545d3504e985a2862255827</update_guid>
+<update_guid_history>740b9428e545d3504e985a2862255827:-1678197899</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_is_live_concert</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_is_live_concert" table="incident"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>Is Live Concert?</column_label><comments/><create_roles/><default_value>false</default_value><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_is_live_concert</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="">boolean</internal_type><mandatory>false</mandatory><max_length>255</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:17:26</sys_created_on><sys_id>d495d86c4705d3505f59f8f4726d43cd</sys_id><sys_name>Is Live Concert?</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_u_is_live_concert</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:17:26</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1638161113</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>d5e2a4a44785d3505f59f8f4726d43c0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24735ee5d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Is Live Concert?</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>a4951c6cf105d350ef3748e6feaa595f</update_guid>
+<update_guid_history>a4951c6cf105d350ef3748e6feaa595f:-1638161113</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_choice_incident_u_genre_style</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_choice action="INSERT_OR_UPDATE" field="u_genre_style" table="incident" version="3"><sys_choice_set action="INSERT_OR_UPDATE"><element>u_genre_style</element><name>incident</name><sys_class_name>sys_choice_set</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:14:46</sys_created_on><sys_id>65f4182c4705d3505f59f8f4726d4382</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_genre_style</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_choice_incident_u_genre_style</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:14:46</sys_updated_on></sys_choice_set><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_genre_style</element><hint/><inactive>false</inactive><label>Industrial Rock</label><language>en</language><name>incident</name><sequence>0</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:14:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6df4182c4705d3505f59f8f4726d4381</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:14:46</sys_updated_on><value>Industrial Rock</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_genre_style</element><hint/><inactive>false</inactive><label>Synth-pop</label><language>en</language><name>incident</name><sequence>1</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:14:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>25f4182c4705d3505f59f8f4726d43ed</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:14:46</sys_updated_on><value>Synth-pop</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_genre_style</element><hint/><inactive>false</inactive><label>Electronic</label><language>en</language><name>incident</name><sequence>2</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:14:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>21f4582c4705d3505f59f8f4726d4300</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:14:46</sys_updated_on><value>Electronic</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_genre_style</element><hint/><inactive>false</inactive><label>Live / Acoustic</label><language>en</language><name>incident</name><sequence>3</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:14:47</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2df4582c4705d3505f59f8f4726d4312</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:14:47</sys_updated_on><value>Live / Acoustic</value></sys_choice></sys_choice></record_update>]]></payload>
+<payload_hash>-357207076</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>d9e268e04785d3505f59f8f4726d43e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a247337fdd0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Genre / Style</target_name>
+<type>Choice list</type>
+<update_domain>global</update_domain>
+<update_guid>25f4582cad05d3505b207546d5c69b27</update_guid>
+<update_guid_history>25f4582cad05d3505b207546d5c69b27:-357207076</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_genre_style_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_genre_style" label="Genre / Style" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_genre_style</element><help/><hint/><label>Genre / Style</label><language>en</language><name>incident</name><plural/><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:19</sys_created_on><sys_id>ed64d4e84705d3505f59f8f4726d43a5</sys_id><sys_mod_count>5</sys_mod_count><sys_name>Genre / Style</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_genre_style_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:14:47</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1363597157</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>d9e2a4a44785d3505f59f8f4726d43c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a24733803f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Genre / Style</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>69f4582c1605d350af2a48535cf24037</update_guid>
+<update_guid_history>69f4582c1605d350af2a48535cf24037:1363597157,3964d4e80805d35049c3925786353ff3:1363597157,a164d4e86605d3505a4a139d7340a1be:-534586833</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_form_sections_991f87290a0006414b6521d3fa9b4176</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="991f87290a0006414b6521d3fa9b4176" sys_domain="global" table="incident" version="3"><sys_ui_form_section action="INSERT_OR_UPDATE"><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2011-04-27 22:41:11</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>991f888c0a00064130d724ce9e28aedf</sys_id><sys_mod_count>1</sys_mod_count><sys_overrides/><sys_ui_form display_value="incident" name="incident" sys_domain="global" view="Default view">991f87290a0006414b6521d3fa9b4176</sys_ui_form><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2011-04-27 22:42:58</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-05 17:12:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3d6418e84705d3505f59f8f4726d4329</sys_id><sys_mod_count>1</sys_mod_count><sys_overrides/><sys_ui_form display_value="incident" name="incident" sys_domain="global" view="Default view">991f87290a0006414b6521d3fa9b4176</sys_ui_form><sys_ui_section caption="Music Production &amp; Gear" display_value="Music Production &amp; Gear" name="incident" sys_domain="global" view="Default view">716418e84705d3505f59f8f4726d4315</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2011-04-27 22:41:11</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>991f89480a00064134a8172add919832</sys_id><sys_mod_count>2</sys_mod_count><sys_overrides/><sys_ui_form display_value="incident" name="incident" sys_domain="global" view="Default view">991f87290a0006414b6521d3fa9b4176</sys_ui_form><sys_ui_section caption="Notes" display_value="Notes" name="incident" sys_domain="global" view="Default view">991f88d20a00064127420bc37824d385</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2011-04-27 22:41:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>991feccf0a0006412ce551cc85c5d5bb</sys_id><sys_mod_count>2</sys_mod_count><sys_overrides/><sys_ui_form display_value="incident" name="incident" sys_domain="global" view="Default view">991f87290a0006414b6521d3fa9b4176</sys_ui_form><sys_ui_section caption="Related Records" display_value="Related Records" name="incident" sys_domain="global" view="Default view">991fec850a0006417c9edda2d4e9c487</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2011-04-27 22:42:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>992099f30a0006412ee11b6059d63900</sys_id><sys_mod_count>2</sys_mod_count><sys_overrides/><sys_ui_form display_value="incident" name="incident" sys_domain="global" view="Default view">991f87290a0006414b6521d3fa9b4176</sys_ui_form><sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="incident" sys_domain="global" view="Default view">992099dd0a0006413c77c9a4b7d410c0</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-05 17:12:21</sys_updated_on></sys_ui_form_section><sys_ui_form action="INSERT_OR_UPDATE"><name>incident</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2011-04-27 22:41:10</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>991f87290a0006414b6521d3fa9b4176</sys_id><sys_mod_count>0</sys_mod_count><sys_name>incident</sys_name><sys_overrides/><sys_package display_value="Upgrade content for 2011 - activated only for new instances" source="upgrade.2011_common_practice">757a8b9290d41310493a380252eb0e48</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_form_sections_991f87290a0006414b6521d3fa9b4176</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2011-04-27 22:41:10</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+<payload_hash>-709724179</payload_hash>
+<remote_update_set display_value="NIN_DM_Music_Project_v1">05e268e04785d3505f59f8f4726d43e6</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 18:15:40</sys_created_on>
+<sys_id>dde2a4a44785d3505f59f8f4726d43c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2473145b80000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 18:15:40</sys_updated_on>
+<table>incident</table>
+<target_name>Incident</target_name>
+<type>Form Sections</type>
+<update_domain>global</update_domain>
+<update_guid>756418e84005d35037b1b462a8041734</update_guid>
+<update_guid_history>756418e84005d35037b1b462a8041734:-709724179,716418e81d05d3507354c60d347af52d:-2117132751,bd6418e88005d3507cb2f6b3e2f39328:39012091</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
